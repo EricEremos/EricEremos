@@ -36,9 +36,9 @@ One concrete example is the speaking exercise: learners can replay the reference
 
 **Every choice has a story.**
 
-A browser card game designed to get people talking. People join the same room, make a choice and reveal it together, leaving space for the conversation that follows. The public page includes the game flow, animated demonstrations and the story behind the name 사연.
+A browser card game designed to get people talking. People join the same room, pick a card that opens for everyone, or pick a side and say why. The showcase leads with a film of the rebuilt interface (5 November 2026), recorded in a local run with the app's own sample room.
 
-<a href="https://github.com/EricEremos/say-on-showcase"><img src="https://raw.githubusercontent.com/EricEremos/say-on-showcase/main/assets/say-on-promo-20261024-poster.png" alt="Say-On film title card on the app’s linen table: Say-On 사연. One table. One question. The whole room." width="100%" /></a>
+<a href="https://github.com/EricEremos/say-on-showcase"><img src="https://raw.githubusercontent.com/EricEremos/say-on-showcase/main/assets/say-on-promo-20261114-poster.png" alt="Say-On film still: the app's own table with an opened question print, 가장 최근에 처음 해 본 일은 뭐예요?, and on the wooden rail below, It opens for everyone at once." width="100%" /></a>
 
 [Play Say-On](https://say-on.vercel.app/) · [Watch the film](https://github.com/EricEremos/say-on-showcase) · [Product showcase](https://github.com/EricEremos/say-on-showcase)
 
@@ -46,9 +46,9 @@ A browser card game designed to get people talking. People join the same room, m
 
 **Your photos. Your Hong Kong.**
 
-A personal photo atlas for the city you know and the corners you are still discovering. The current showcase leads with the photo map, district summary and collection of place cards from the release-144 development audit on 23 October 2026. These are actual interface captures with sample places and photographs; the dates and totals are demonstration data. The earlier Walk preview remains available as a separate design example.
+A personal photo atlas for the city you know and the corners you are still discovering: every district you photograph opens a station on your own line. The showcase leads with a film of release 191 (KOWLO 2.0, 10 November 2026), run locally with the project's synthetic sample photographs; places, dates and totals are demonstration data.
 
-<a href="https://github.com/EricEremos/kowlo-showcase"><img src="https://raw.githubusercontent.com/EricEremos/kowlo-showcase/main/assets/kowlo-promo-20261024-poster.png" alt="KOWLO film title card: the kowlo wordmark built from map tiles over Hong Kong at night, with The moments you kept." width="100%" /></a>
+<a href="https://github.com/EricEremos/kowlo-showcase"><img src="https://raw.githubusercontent.com/EricEremos/kowlo-showcase/main/assets/kowlo-promo-20261114-poster.png" alt="KOWLO film still: under a station sign reading 新站, A new station opens, the app's Map home on a phone, 08 of 18 stations open, the new station Islands, between other stops on the line." width="100%" /></a>
 
 [Watch the film](https://github.com/EricEremos/kowlo-showcase) · [Product showcase](https://github.com/EricEremos/kowlo-showcase)
 
@@ -64,13 +64,63 @@ A native Mac app for understanding storage before deciding what to remove. The s
 
 ### Qav
 
-**Find where your connection gets tangled.**
+**Measure the line. Straighten what's yours.**
 
-A Mac connection diagnostic tool that follows the route through Wi-Fi, router, provider, VPN and the internet. Its working interface separates status, possible fixes and results, helping make a connection problem easier to investigate.
+A Mac menu bar app that reads the whole connection, from this Mac through Wi-Fi, router, provider and VPN to the internet, as one line, fixes the parts this Mac can fix, and checks every fix on and off. The showcase film is drawn by the app itself from its newest code (10 November 2026), with its built-in sample data.
 
-<a href="https://github.com/EricEremos/qav-showcase"><img src="https://raw.githubusercontent.com/EricEremos/qav-showcase/Eremos/assets/qav-promo-20261024-poster.png" alt="Qav film title card: the cord ties Qav’s mark and lights the bulb, with Stop guessing. Qav sees where your connection falters." width="100%" /></a>
+<a href="https://github.com/EricEremos/qav-showcase"><img src="https://raw.githubusercontent.com/EricEremos/qav-showcase/Eremos/assets/qav-promo-20261114-poster.png" alt="Qav film still: in the dark, Straighten what's yours, above Qav's own line with its last loop untying and the stretch before it lit." width="100%" /></a>
 
 [Watch the film](https://github.com/EricEremos/qav-showcase) · [Product showcase](https://github.com/EricEremos/qav-showcase)
+
+### Dearwhen
+
+**Find a time together.**
+
+A private room where each person paints the times they could meet; the room finds the stretch everyone shares, and a time becomes the meeting only when each person agrees. Live, with a public sample room.
+
+<a href="https://github.com/EricEremos/dearwhen-showcase"><img src="https://raw.githubusercontent.com/EricEremos/dearwhen-showcase/main/assets/dearwhen-promo-20261114-poster.png" alt="Dearwhen film still: One stretch works for all three. The sample room's day rows for You, Alex and Jamie, with the shared stretch 13:00 to 14:30." width="100%" /></a>
+
+[Open Dearwhen](https://dwhen.pages.dev) · [Watch the film](https://github.com/EricEremos/dearwhen-showcase)
+
+### Skinlog
+
+**Check a label before you buy.**
+
+Photograph or paste a product label, confirm every word, and see which ingredients match what you told it about yourself. Live.
+
+<a href="https://github.com/EricEremos/skinlog-showcase"><img src="https://raw.githubusercontent.com/EricEremos/skinlog-showcase/main/assets/skinlog-promo-20261114-poster.png" alt="Skinlog film still: See what matters to you. The result in label order, Water, Glycerin, Niacinamide, Panthenol, Parfum, with a plum dot beside Parfum and the note Contains fragrance you prefer to avoid." width="100%" /></a>
+
+[Open Skinlog](https://skinlog-daily.pages.dev) · [Watch the film](https://github.com/EricEremos/skinlog-showcase)
+
+### Elim Play
+
+**They know. You guess.**
+
+A guessing game for a room: two players each carry a word only they cannot see, and the whole room watches both. Live, in Korean and English.
+
+<a href="https://github.com/EricEremos/elim-play-showcase"><img src="https://raw.githubusercontent.com/EricEremos/elim-play-showcase/main/assets/elim-play-promo-20261114-poster.png" alt="Elim Play film still: Everyone sees your word. Except you. Haneul's phone shows ??? for her own word and Penguin for Bada's; Bada's phone shows Giraffe for Haneul's and ??? for his own." width="100%" /></a>
+
+[Play Elim Play](https://elimplay.pages.dev) · [Watch the film](https://github.com/EricEremos/elim-play-showcase)
+
+### Sakku
+
+**하루의 조각을 엮는 책**
+
+A paper album on screen for the pieces of a day: keepsakes, a line of handwriting and a page that turns. In development.
+
+<a href="https://github.com/EricEremos/sakku-showcase"><img src="https://raw.githubusercontent.com/EricEremos/sakku-showcase/main/assets/sakku-promo-20261114-poster.png" alt="Sakku film still: an open paper album with a ticket, gingham tape, a pressed cosmos and one handwritten line, and the words Then the tools step back." width="100%" /></a>
+
+[Watch the film](https://github.com/EricEremos/sakku-showcase)
+
+### Kumi
+
+**A little space for the Word.**
+
+An iPhone app for a few quiet minutes with Scripture each day: one passage, one private question, one small thing to carry, and a lion cub for company. In development.
+
+<a href="https://github.com/EricEremos/kumi-showcase"><img src="https://raw.githubusercontent.com/EricEremos/kumi-showcase/main/assets/kumi-promo-20261114-poster.png" alt="Kumi film still: Room to rest, at night: the app on a phone with the lion cub resting, in the app's own watercolour landscape with its lit lantern." width="100%" /></a>
+
+[Watch the film](https://github.com/EricEremos/kumi-showcase)
 
 ### REED
 
