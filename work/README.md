@@ -4,7 +4,24 @@ I study Marketing & Information Systems at HKUST. Across team projects and apps 
 
 The public showcases below let you see the products without access to private source repositories. Captions distinguish current screens, earlier captures and sample content.
 
+[2026 portfolio](https://eric-kim.pages.dev/)
+
+## All projects
+
+- **Team projects** · [Known](#known) · [MELI](#meli) · [XiYouQuest](#xiyouquest)
+- **Live apps and games** · [Say-On](#say-on) · [Elim Play](#elim-play) · [Skinlog](#skinlog) · [Dearwhen](#dearwhen)
+- **Apps and prototypes in development** · [KOWLO](#kowlo) · [Kumi](#kumi) · [Qav](#qav) · [Yeoback](#yeoback) · [Sakku](#sakku) · [MissionBuddy](#missionbuddy) · [REED](#reed)
+- **Mentorship and marketing** · [AI Mentorship](#ai-mentorship) · [REACH](#reach)
+
 ## With the team
+
+### Known
+
+**First Runner-up · Cathay Hackathon 2026, Student Track (Team E497).**
+
+We prototyped a voice-led assistant that lets travellers review their assistance needs and approve a brief to share with airline staff.
+
+[Project and demo](https://github.com/EricEremos/known-cathay-hackathon)
 
 ### MELI
 
@@ -131,6 +148,26 @@ A voice notebook in development for Mac and iPhone. Recording and readable trans
 <a href="https://github.com/EricEremos/reed-showcase"><img src="https://raw.githubusercontent.com/EricEremos/reed-showcase/Eremos/assets/reed-promo-20261024-poster.png" alt="REED film title card on coral: the reed wordmark with What would you like to keep?" width="100%" /></a>
 
 [Watch the film](https://github.com/EricEremos/reed-showcase) · [Product showcase](https://github.com/EricEremos/reed-showcase)
+
+### MissionBuddy
+
+A giving-site prototype that helps people compare missionary projects and learn what each project needs.
+
+[Project showcase](https://github.com/EricEremos/missionbuddy-showcase)
+
+## Mentorship and marketing
+
+### AI Mentorship
+
+Hands-on AI sessions for dental clinic owners in Hong Kong. We applied AI tools to practical tasks such as building a website for a practice.
+
+[2026 portfolio](https://eric-kim.pages.dev/)
+
+### REACH
+
+A multilingual marketing and consultation site preview for businesses in Korea looking to reach international travellers through AI search. The preview covers Korean, English and Chinese.
+
+[2026 portfolio](https://eric-kim.pages.dev/)
 
 ## What these projects have in common
 
