@@ -8,7 +8,7 @@ I’m Eric (Hyunjun Kim), a Marketing & Information Systems student at HKUST. I 
 
 ### Team milestones
 
-- **November 2026 · First Runner-up (2nd place), Student Track, Cathay Hackathon 2026.** My team’s project, Known, proposed a way for passengers to review their assistance needs and for airport teams to confirm who would take the next step.
+- **November 2026 · First Runner-up (2nd place), Student Track, Cathay Hackathon 2026.** My team’s project, [Known](https://github.com/EricEremos/known-cathay-hackathon), prototyped a voice assistant that lets passengers review their assistance needs and share an approved brief with airport teams.
 - **2026 · 1st Place, HKUST GenAI Hackathon.** I contributed to [XiYouQuest](https://github.com/EricEremos/xiyouquest-showcase), a team project that turns language practice into a role-playing game.
 
 ### Selected work
