@@ -2,7 +2,7 @@
 
 I’m Eric (Hyunjun Kim), a Marketing & Information Systems student at HKUST. I research what people need, then design, build and explain products they can use.
 
-[Visit my 2026 portfolio](https://eric-kim.pages.dev/)
+[Visit my 2026 portfolio](https://eric-kim.pages.dev/) · [Watch the portfolio film](https://github.com/EricEremos/the-useful-world-showcase)
 
 ## Find a project
 
@@ -173,7 +173,6 @@ A giving-site prototype that helps people compare missionary projects and learn 
 <a href="https://github.com/EricEremos/missionbuddy-showcase"><img src="https://raw.githubusercontent.com/EricEremos/missionbuddy-showcase/main/assets/missionbuddy-poster-20261203.png" alt="MissionBuddy poster: Beside one missionary. Giving site prototype for missionary projects." width="100%" /></a>
 
 [Open the prototype](https://missionbuddy.pages.dev/en/) · [Watch the film](https://github.com/EricEremos/missionbuddy-showcase)
-
 
 ### Abide
 
