@@ -22,7 +22,6 @@ I’m Eric (Hyunjun Kim), a Marketing & Information Systems student at HKUST. I 
 | [Sakku](#sakku) | Keep the small pieces of a day in a digital paper album · Product film |
 | [MissionBuddy](#missionbuddy) | Compare missionary projects and what each needs · Prototype |
 | [REED](#reed) | Keep a spoken thought and find it again · Voice notebook in development |
-| [Selah](#selah) | Write, transpose and print worship lead sheets · Local web app in development |
 | [기대 · Abide](#abide) | Practise your choir part for a Christmas anthem · Live site |
 | [나란히](#naranhi) | Read the Bible side by side with one other person · Private web app |
 | [우리집](#ourzip) | Keep a home's money, plans and papers together · In development |
@@ -175,15 +174,6 @@ A giving-site prototype that helps people compare missionary projects and learn 
 
 [Open the prototype](https://missionbuddy.pages.dev/en/) · [Watch the film](https://github.com/EricEremos/missionbuddy-showcase)
 
-### Selah
-
-**Music for Sunday.**
-
-A local lead-sheet studio for worship teams: one melody, Korean lyrics and chord symbols, transposed in a tap and ready to print or export as MusicXML.
-
-<a href="https://github.com/EricEremos/selah-showcase"><img src="https://raw.githubusercontent.com/EricEremos/selah-showcase/main/assets/selah-poster-20261203.png" alt="Selah poster: Music for Sunday. Worship lead-sheet studio, local web app in development." width="100%" /></a>
-
-[Watch the film](https://github.com/EricEremos/selah-showcase)
 
 ### Abide
 
