@@ -37,7 +37,7 @@ I’m Eric (Hyunjun Kim), a Marketing & Information Systems student at HKUST. I 
 
 We prototyped a voice assistant that helps passengers explain their assistance needs before travel. Passengers can review the brief and choose what to share with airline staff.
 
-<a href="https://github.com/EricEremos/known-showcase"><img src="https://raw.githubusercontent.com/EricEremos/known-showcase/main/assets/known-poster-20261203.png" alt="Known poster: Tell it once. Voice assistant prototype, Cathay Hackathon 2026, First Runner-up." width="100%" /></a>
+<a href="https://github.com/EricEremos/known-showcase"><img src="https://raw.githubusercontent.com/EricEremos/known-showcase/main/assets/known-poster-20261203.png" alt="Known poster: Tell it once. Voice assistant prototype · Cathay Hackathon 2026, First Runner-up." width="100%" /></a>
 
 [Watch the Known showcase](https://github.com/EricEremos/known-showcase) · [Explore the prototype and team project](https://github.com/EricEremos/known-cathay-hackathon)
 
@@ -191,7 +191,7 @@ A local lead-sheet studio for worship teams: one melody, Korean lyrics and chord
 
 A choir part-practice site for 거룩한 밤 (O Holy Night) in four parts. Pick your voice, practise bar by bar, then hear the whole choir together.
 
-<a href="https://github.com/EricEremos/abide-showcase"><img src="https://raw.githubusercontent.com/EricEremos/abide-showcase/main/assets/abide-poster-20261203.png" alt="기대 · Abide poster: Find your part. Choir part-practice site for a Christmas anthem, live." width="100%" /></a>
+<a href="https://github.com/EricEremos/abide-showcase"><img src="https://raw.githubusercontent.com/EricEremos/abide-showcase/main/assets/abide-poster-20261203.png" alt="기대 · Abide poster: Find your part. Choir part-practice site for a Christmas anthem · live." width="100%" /></a>
 
 [Open the practice site](https://gidae-abide.pages.dev) · [Watch the film](https://github.com/EricEremos/abide-showcase)
 
@@ -201,7 +201,7 @@ A choir part-practice site for 거룩한 밤 (O Holy Night) in four parts. Pick 
 
 A quiet Bible-reading web app for two people who read the same plan through the month, a little each day.
 
-<a href="https://github.com/EricEremos/naranhi-showcase"><img src="https://raw.githubusercontent.com/EricEremos/naranhi-showcase/main/assets/naranhi-poster-20261203.png" alt="나란히 poster: Side by side. Bible reading for two, private web app." width="100%" /></a>
+<a href="https://github.com/EricEremos/naranhi-showcase"><img src="https://raw.githubusercontent.com/EricEremos/naranhi-showcase/main/assets/naranhi-poster-20261203.png" alt="나란히 poster: Side by side. Bible reading for two, side by side · private web app." width="100%" /></a>
 
 [Watch the film](https://github.com/EricEremos/naranhi-showcase)
 
@@ -221,15 +221,13 @@ A shared record for the people who run a home together: money, plans and papers,
 
 Weekly AI mentorship for four dentists in Hong Kong. I wrote the course, built an AI knowledge note with each dentist, and taught them to check a wireframe against what they meant, so they could build the websites and tools their practices needed.
 
-<a href="https://github.com/EricEremos/ai-mentorship-showcase"><img src="https://raw.githubusercontent.com/EricEremos/ai-mentorship-showcase/main/assets/ai-mentorship-poster-20261203.png" alt="AI Mentorship poster: Build what you need. Weekly AI mentorship for four dentists, Hong Kong." width="100%" /></a>
-
-[Watch the film](https://github.com/EricEremos/ai-mentorship-showcase)
+[2026 portfolio](https://eric-kim.pages.dev/)
 
 ### REACH
 
 When patients from abroad ask AI, is the clinic the answer? REACH checks what AI says about a Korean clinic, fixes it at the source with the clinic's approval, and shows what changed.
 
-<a href="https://github.com/EricEremos/reach-showcase"><img src="https://raw.githubusercontent.com/EricEremos/reach-showcase/main/assets/reach-poster-20261203.png" alt="REACH poster: Ask AI. AI-search visibility service for Korean clinics, live site." width="100%" /></a>
+<a href="https://github.com/EricEremos/reach-showcase"><img src="https://raw.githubusercontent.com/EricEremos/reach-showcase/main/assets/reach-poster-20261203.png" alt="REACH poster: Ask AI. AI-search visibility service for Korean clinics · live site." width="100%" /></a>
 
 [Open REACH](https://getreach-v3.pages.dev/en/) · [Watch the film](https://github.com/EricEremos/reach-showcase)
 
